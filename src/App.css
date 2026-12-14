@@ -1,0 +1,573 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  background: #fcf9f7;
+  color: #55464c;
+}
+
+.sidebar {
+  width: 245px;
+  background: #fff;
+  padding: 32px 22px;
+  border-left: 1px solid #f1e8e7;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 55px;
+}
+
+.brand-icon {
+  font-size: 37px;
+  color: #d98eaa;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #694d5b;
+}
+
+.brand small {
+  font-size: 9px;
+  color: #b79da8;
+  letter-spacing: 1px;
+}
+
+.menu-title {
+  color: #b6a4ac;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+nav {
+  display: grid;
+  gap: 9px;
+}
+
+.nav-item {
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 12px;
+  color: #8d7b83;
+  font-size: 13px;
+  border: none;
+  background: transparent;
+  text-align: right;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.nav-item.active {
+  background: #f9eaf0;
+  color: #b95e82;
+  font-weight: 700;
+}
+
+.team-card {
+  margin-top: auto;
+  background: #fcf0f3;
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+}
+
+.team-card > span {
+  font-size: 28px;
+}
+
+.team-card strong {
+  display: block;
+  margin-top: 8px;
+}
+
+.team-card p {
+  color: #a58c98;
+  font-size: 12px;
+}
+
+.members {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.members span,
+.profile {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e7b5c9;
+  color: white;
+  font-weight: 700;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 42px 55px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #c18ca1;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.topbar h1 {
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.topbar p,
+.welcome-card p {
+  font-size: 13px;
+  color: #a28f98;
+}
+
+.profile {
+  width: 46px;
+  height: 46px;
+  background: #e7b5c9;
+}
+
+.welcome-card {
+  background: linear-gradient(110deg, #f8e6ed, #fceff1);
+  border-radius: 22px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome-card h2 {
+  font-size: 21px;
+}
+
+.welcome-label {
+  font-size: 10px;
+  color: #b77c96;
+  letter-spacing: 1px;
+}
+
+.welcome-flower {
+  font-size: 65px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #f2e9eb;
+  border-radius: 17px;
+  padding: 20px;
+}
+
+.stat-card > span {
+  font-size: 22px;
+}
+
+.stat-card p {
+  color: #a28f98;
+  font-size: 12px;
+}
+
+.stat-card strong {
+  font-size: 25px;
+  color: #76566a;
+}
+
+.task-section,
+.archive-section,
+.weekly-placeholder {
+  background: white;
+  padding: 28px;
+  border: 1px solid #f1e8e9;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.section-heading h2 {
+  margin-top: 7px;
+  font-size: 20px;
+}
+
+.task-count {
+  color: #b17c94;
+  font-size: 12px;
+}
+
+.progress-track {
+  height: 8px;
+  background: #f5eaf0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 18px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #d995b1;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.add-task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.add-task input,
+.add-task select,
+.edit-form input,
+.edit-form select {
+  border: 1px solid #f0e5e9;
+  border-radius: 10px;
+  padding: 12px;
+  background: white;
+  color: #76566a;
+  font-family: inherit;
+  outline: none;
+  min-width: 0;
+}
+
+.add-task input:first-child {
+  flex: 1;
+}
+
+.add-task select,
+.edit-form select {
+  cursor: pointer;
+}
+
+.add-task button,
+.save-btn {
+  background: #d98eaa;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0 20px;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.task-list {
+  display: grid;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #f4edef;
+  border-radius: 13px;
+  transition: background 0.2s;
+}
+
+.task-item:hover {
+  background: #fffafb;
+}
+
+.task-checkbox {
+  appearance: none;
+  position: absolute;
+  opacity: 0;
+  width: 21px;
+  height: 21px;
+  cursor: pointer;
+}
+
+.custom-check {
+  width: 21px;
+  height: 21px;
+  border: 1.5px solid #e4c4d2;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  color: white;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.task-item.completed .custom-check {
+  background: #d995b1;
+  border-color: #d995b1;
+}
+
+.task-info {
+  flex: 1;
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.task-info strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.task-info small {
+  color: #b39da7;
+  font-size: 11px;
+}
+
+.task-item.completed .task-info strong {
+  text-decoration: line-through;
+  color: #b6a8ae;
+}
+
+.owner {
+  background: #f9edf2;
+  color: #b27591;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.task-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.task-actions button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: #fcf5f7;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.task-actions button:hover {
+  background: #f6e5ec;
+}
+
+.edit-form {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 9px;
+}
+
+.edit-form input:first-child {
+  grid-column: span 4;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 8px;
+  grid-column: span 4;
+}
+
+.save-btn,
+.cancel-btn {
+  padding: 9px 18px;
+  border-radius: 9px;
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+.cancel-btn {
+  background: #f6eef1;
+  color: #9c7185;
+}
+
+.archived {
+  background: #fffcfd;
+}
+
+.archive-icon {
+  font-size: 20px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #b39da7;
+  padding: 22px;
+  font-size: 13px;
+}
+
+.weekly-placeholder {
+  text-align: center;
+  padding: 35px;
+}
+
+.weekly-placeholder > span {
+  font-size: 32px;
+}
+
+.weekly-placeholder h2 {
+  font-size: 18px;
+}
+
+.weekly-placeholder p {
+  color: #a28f98;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  color: #b9a5ae;
+  font-size: 11px;
+  padding: 30px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 1000px) {
+  .main-content {
+    padding: 30px 22px;
+  }
+
+  .sidebar {
+    width: 210px;
+  }
+
+  .add-task {
+    flex-wrap: wrap;
+  }
+
+  .add-task input:first-child {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 800px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: auto;
+    padding: 18px;
+    border-left: none;
+    border-bottom: 1px solid #f1e8e7;
+  }
+
+  .brand {
+    margin-bottom: 18px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .team-card {
+    display: none;
+  }
+
+  .main-content {
+    padding: 22px 15px;
+  }
+
+  .topbar h1 {
+    font-size: 18px;
+  }
+
+  .welcome-card {
+    padding: 20px;
+  }
+
+  .welcome-card h2 {
+    font-size: 16px;
+  }
+
+  .welcome-flower {
+    font-size: 40px;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stat-card {
+    padding: 12px;
+  }
+
+  .stat-card p {
+    font-size: 10px;
+  }
+
+  .task-section,
+  .archive-section {
+    padding: 17px;
+  }
+
+  .owner {
+    font-size: 9px;
+    padding: 5px 8px;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .task-info {
+    flex-basis: 60%;
+  }
+
+  .task-actions {
+    margin-right: auto;
+  }
+
+  .edit-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .edit-form input:first-child,
+  .edit-actions {
+    grid-column: span 2;
+  }
+
+  .add-task select,
+  .add-task input[type="date"] {
+    flex: 1;
+  }
+}
