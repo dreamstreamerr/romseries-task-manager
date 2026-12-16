@@ -1,16 +1,60 @@
-# React + Vite
+# RomSeries Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A task management app built for the RomSeries team to keep track of daily work and manage tasks in one place.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://romseries-task-manager.salmaajami7.workers.dev/
 
-## React Compiler
+## What it does
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The app provides a shared workspace where team members can manage their tasks.
 
-## Expanding the ESLint configuration
+- Add, edit, and delete tasks
+- Assign tasks to team members
+- Set categories and due dates
+- Mark tasks as completed
+- Archive and restore tasks
+- Manage tasks in a shared workspace
+- Keep data synchronized between users
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Built With
+
+- React
+- JavaScript
+- Vite
+- Supabase
+- PostgreSQL
+- Cloudflare Workers
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/dreamstreamerr/romseries-task-manager.git
+cd romseries-task-manager
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file and add your Supabase credentials:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## Deployment
+
+The app is deployed on Cloudflare Workers.
